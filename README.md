@@ -16,7 +16,7 @@
 
 Diseño y programo herramientas pequeñas, rápidas y abiertas que resuelven problemas concretos. Me interesa el software que se integra bien con el sistema, cuida tus datos y se puede inspeccionar antes de ejecutarlo.
 
-Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagnóstico para **Linux**, flujos de trabajo con **agentes de IA** y proyectos para **PS5**.
+Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagnóstico para **Linux**, seguridad para **apps con IA** y proyectos para **PS5**.
 
 ## Proyectos destacados
 
@@ -40,6 +40,16 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn�
         <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
         &nbsp;<code>Shell · SwiftUI</code><br>
         Tu MacBook sigue trabajando con la tapa cerrada mientras tus agentes de IA están activos, con protección térmica y de batería.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/llm-web-guard-icon.png" alt="llm-web-guard" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/llm-web-guard"><strong>llm-web-guard</strong></a>
+        &nbsp;<code>Python · MCP · AI Security</code><br>
+        CLI, GitHub Action y servidor MCP para detectar claves expuestas, prompts manipulables y endpoints de IA sin controles.
       </td>
     </tr>
     <tr>
