@@ -16,7 +16,7 @@
 
 Diseño y programo herramientas pequeñas, rápidas y abiertas que resuelven problemas concretos. Me interesa el software que se integra bien con el sistema, cuida tus datos y se puede inspeccionar antes de ejecutarlo.
 
-Ahora mismo estoy construyendo utilidades para **macOS**, flujos de trabajo con **agentes de IA** y herramientas para **PS5**.
+Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagnóstico para **Linux**, flujos de trabajo con **agentes de IA** y proyectos para **PS5**.
 
 ## Proyectos destacados
 
@@ -40,6 +40,26 @@ Ahora mismo estoy construyendo utilidades para **macOS**, flujos de trabajo con 
         <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
         &nbsp;<code>Shell · SwiftUI</code><br>
         Tu MacBook sigue trabajando con la tapa cerrada mientras tus agentes de IA están activos, con protección térmica y de batería.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/ipp-doctor-icon.png" alt="ipp-doctor" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/ipp-doctor"><strong>ipp-doctor</strong></a>
+        &nbsp;<code>Python · Linux · IPP</code><br>
+        Diagnóstico de solo lectura que explica por qué una impresora IPP/driverless no imprime, sin root ni cambios en CUPS.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/cups-support-bundle-icon.png" alt="cups-support-bundle" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/cups-support-bundle"><strong>cups-support-bundle</strong></a>
+        &nbsp;<code>Python · CUPS · Privacidad</code><br>
+        Genera un informe de soporte de CUPS y sustituye IPs, hostnames, credenciales y otros datos antes de compartirlo.
       </td>
     </tr>
     <tr>
