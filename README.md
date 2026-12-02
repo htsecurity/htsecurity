@@ -44,6 +44,16 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn�
     </tr>
     <tr>
       <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/header-replay-icon.png" alt="header-replay" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/header-replay"><strong>header-replay</strong></a>
+        &nbsp;<code>Python · Playwright · MCP</code><br>
+        Ensaya cabeceras de seguridad en un navegador real y detecta qué se rompe antes de desplegar. CLI, GitHub Action y MCP.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
         <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/llm-web-guard-icon.png" alt="llm-web-guard" width="56">
       </td>
       <td valign="middle">
