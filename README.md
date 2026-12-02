@@ -59,7 +59,7 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn�
       <td valign="middle">
         <a href="https://github.com/htsecurity/llm-web-guard"><strong>llm-web-guard</strong></a>
         &nbsp;<code>Python · MCP · AI Security</code><br>
-        CLI, GitHub Action y servidor MCP para detectar claves expuestas, prompts manipulables y endpoints de IA sin controles.
+        CLI, GitHub Action y MCP para detectar claves expuestas, prompts manipulables, salidas hacia eval/shell/URLs y herramientas con shell o SQL. Baseline, supresiones y revisión con Ollama o OpenRouter.
       </td>
     </tr>
     <tr>
