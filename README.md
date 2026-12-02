@@ -1,33 +1,93 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/banner.png" alt="htsecurity — Pequeñas apps. Grandes superpoderes." width="100%">
+</p>
 
-# htsecurity
+<p align="center">
+  <a href="https://htsecurity.github.io">
+    <img alt="Visitar el portfolio" src="https://img.shields.io/badge/PORTFOLIO-htsecurity.github.io-C8FF3D?style=for-the-badge&labelColor=080908">
+  </a>
+  &nbsp;
+  <a href="https://github.com/htsecurity?tab=repositories">
+    <img alt="Ver repositorios" src="https://img.shields.io/badge/C%C3%93DIGO-Repositorios-171A15?style=for-the-badge&labelColor=171A15">
+  </a>
+</p>
 
-### Pequeñas apps. Grandes superpoderes.
+## Sobre mí
 
-Herramientas de código abierto para macOS, PS5 y desarrolladores.
-Diseñadas para resolver problemas reales, con tus datos en tu equipo.
+Diseño y programo herramientas pequeñas, rápidas y abiertas que resuelven problemas concretos. Me interesa el software que se integra bien con el sistema, cuida tus datos y se puede inspeccionar antes de ejecutarlo.
 
-<a href="https://htsecurity.github.io">
-  <img alt="Visitar htsecurity.github.io" src="https://img.shields.io/badge/VISITAR%20EL%20PORTFOLIO-htsecurity.github.io-C8FF3D?style=for-the-badge&labelColor=080908">
-</a>
+Ahora mismo estoy construyendo utilidades para **macOS**, flujos de trabajo con **agentes de IA** y herramientas para **PS5**.
 
-</div>
+## Proyectos destacados
 
-## Proyectos
+<table width="100%" cellspacing="0" cellpadding="10" border="0">
+  <tbody>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/sbtfix-icon.png" alt="sbtfix" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/sbtfix"><strong>sbtfix</strong></a>
+        &nbsp;<code>Swift · macOS</code><br>
+        Tus auriculares Sony en la barra de menús del Mac: modos de escucha, sonido ambiente y batería, sin sacar el móvil.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/macvibe-icon.png" alt="MacVibe" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
+        &nbsp;<code>Shell · SwiftUI</code><br>
+        Tu MacBook sigue trabajando con la tapa cerrada mientras tus agentes de IA están activos, con protección térmica y de batería.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/htransfer-icon.png" alt="HTransferPS5" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/HTransferPS5"><strong>HTransferPS5</strong></a>
+        &nbsp;<code>Electron · JavaScript</code><br>
+        Biblioteca local para conservar, verificar con SHA-256 y exportar copias de tus partidas de PS5.
+      </td>
+    </tr>
+    <tr>
+      <td width="72" align="center" valign="middle">
+        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/save-lab-icon.png" alt="GTA VI Save Lab" width="56">
+      </td>
+      <td valign="middle">
+        <a href="https://github.com/htsecurity/GTA-VI-Save-Lab"><strong>GTA VI Save Lab</strong></a>
+        &nbsp;<code>Python · Desktop</code><br>
+        Editor de partidas descifradas de GTA VI que siempre escribe una copia nueva y deja intacto el original.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-| Proyecto | Qué hace |
-|---|---|
-| [**sbtfix**](https://github.com/htsecurity/sbtfix) | Controla auriculares Sony desde la barra de menús del Mac: modos de sonido, ambiente y batería. |
-| [**MacVibe**](https://github.com/htsecurity/macvibe) | Mantiene el MacBook trabajando con la tapa cerrada mientras tus agentes de IA están ocupados, con protección térmica y de batería. |
-| [**HTransferPS5**](https://github.com/htsecurity/HTransferPS5) | Guarda y verifica copias de tus partidas de PS5 con SHA-256. |
-| [**GTA VI Save Lab**](https://github.com/htsecurity/GTA-VI-Save-Lab) | Edita copias de partidas descifradas de GTA VI sin modificar el original. |
+## Cómo trabajo
 
-## Cómo entiendo el software
+- **Local por defecto.** Tus archivos y tus decisiones se quedan en tu equipo.
+- **Nativo cuando importa.** Interfaces ligeras, integradas y sin procesos innecesarios.
+- **Abierto para inspeccionar.** Código público, licencias claras y releases accesibles.
+- **Con propósito.** Si una herramienta no resuelve un problema real, no hace falta construirla.
 
-`Local first` · `Código abierto` · `Interfaces nativas` · `Sin telemetría innecesaria`
+## Stack
 
-<div align="center">
+<p>
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-080908?style=flat-square&logo=swift&logoColor=C8FF3D">
+  <img alt="Python" src="https://img.shields.io/badge/Python-080908?style=flat-square&logo=python&logoColor=C8FF3D">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-080908?style=flat-square&logo=typescript&logoColor=C8FF3D">
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-080908?style=flat-square&logo=electron&logoColor=C8FF3D">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-080908?style=flat-square&logo=gnubash&logoColor=C8FF3D">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-080908?style=flat-square&logo=githubactions&logoColor=C8FF3D">
+</p>
 
-**[Explora todos los proyectos →](https://htsecurity.github.io)**
+---
 
-</div>
+<p align="center">
+  <sub>
+    Código abierto · Local first · Sin humo<br>
+    <a href="https://htsecurity.github.io"><strong>Explora el portfolio →</strong></a>
+  </sub>
+</p>
