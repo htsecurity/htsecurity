@@ -4,15 +4,15 @@
 
 <p align="center">
   <a href="https://htsecurity.github.io/en/">
-    <img alt="Visit the portfolio" src="https://img.shields.io/badge/PORTFOLIO-htsecurity.github.io-C8FF3D?style=for-the-badge&labelColor=080908">
+    <img alt="Visit the portfolio" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/portfolio-htsecurity-github-io-c8ff3d.svg">
   </a>
   &nbsp;
   <a href="https://github.com/htsecurity?tab=repositories">
-    <img alt="View repositories" src="https://img.shields.io/badge/CODE-Repositories-171A15?style=for-the-badge&labelColor=171A15">
+    <img alt="View repositories" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/code-repositories-171a15.svg">
   </a>
   &nbsp;
   <a href="https://www.youtube.com/@htsecuritygithub">
-    <img alt="Watch on YouTube" src="https://img.shields.io/badge/VIDEOS-YouTube-FF0000?style=for-the-badge&labelColor=171A15">
+    <img alt="Watch on YouTube" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/videos-youtube-ff0000.svg">
   </a>
 </p>
 
@@ -142,12 +142,12 @@ Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, 
 ## Stack
 
 <p>
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-080908?style=flat-square&logo=swift&logoColor=C8FF3D">
-  <img alt="Python" src="https://img.shields.io/badge/Python-080908?style=flat-square&logo=python&logoColor=C8FF3D">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-080908?style=flat-square&logo=typescript&logoColor=C8FF3D">
-  <img alt="Electron" src="https://img.shields.io/badge/Electron-080908?style=flat-square&logo=electron&logoColor=C8FF3D">
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-080908?style=flat-square&logo=gnubash&logoColor=C8FF3D">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-080908?style=flat-square&logo=githubactions&logoColor=C8FF3D">
+  <img alt="Swift" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/swift-080908.svg">
+  <img alt="Python" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/python-080908.svg">
+  <img alt="TypeScript" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/typescript-080908.svg">
+  <img alt="Electron" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/electron-080908.svg">
+  <img alt="Bash" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/bash-080908.svg">
+  <img alt="GitHub Actions" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/github-actions-080908.svg">
 </p>
 
 ---
@@ -168,15 +168,15 @@ Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, 
 
 <p align="center">
   <a href="https://htsecurity.github.io">
-    <img alt="Visitar el portfolio" src="https://img.shields.io/badge/PORTFOLIO-htsecurity.github.io-C8FF3D?style=for-the-badge&labelColor=080908">
+    <img alt="Visitar el portfolio" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/portfolio-htsecurity-github-io-c8ff3d.svg">
   </a>
   &nbsp;
   <a href="https://github.com/htsecurity?tab=repositories">
-    <img alt="Ver repositorios" src="https://img.shields.io/badge/C%C3%93DIGO-Repositorios-171A15?style=for-the-badge&labelColor=171A15">
+    <img alt="Ver repositorios" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/c-digo-repositorios-171a15.svg">
   </a>
   &nbsp;
   <a href="https://www.youtube.com/@htsecuritygithub">
-    <img alt="Ver en YouTube" src="https://img.shields.io/badge/V%C3%8DDEOS-YouTube-FF0000?style=for-the-badge&labelColor=171A15">
+    <img alt="Ver en YouTube" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/v-deos-youtube-ff0000.svg">
   </a>
 </p>
 
@@ -304,12 +304,12 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn√
 ## Stack
 
 <p>
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-080908?style=flat-square&logo=swift&logoColor=C8FF3D">
-  <img alt="Python" src="https://img.shields.io/badge/Python-080908?style=flat-square&logo=python&logoColor=C8FF3D">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-080908?style=flat-square&logo=typescript&logoColor=C8FF3D">
-  <img alt="Electron" src="https://img.shields.io/badge/Electron-080908?style=flat-square&logo=electron&logoColor=C8FF3D">
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-080908?style=flat-square&logo=gnubash&logoColor=C8FF3D">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-080908?style=flat-square&logo=githubactions&logoColor=C8FF3D">
+  <img alt="Swift" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/swift-080908.svg">
+  <img alt="Python" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/python-080908.svg">
+  <img alt="TypeScript" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/typescript-080908.svg">
+  <img alt="Electron" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/electron-080908.svg">
+  <img alt="Bash" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/bash-080908.svg">
+  <img alt="GitHub Actions" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/github-actions-080908.svg">
 </p>
 
 ---
