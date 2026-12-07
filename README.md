@@ -10,6 +10,10 @@
   <a href="https://github.com/htsecurity?tab=repositories">
     <img alt="View repositories" src="https://img.shields.io/badge/CODE-Repositories-171A15?style=for-the-badge&labelColor=171A15">
   </a>
+  &nbsp;
+  <a href="https://www.youtube.com/@htsecuritygithub">
+    <img alt="Watch on YouTube" src="https://img.shields.io/badge/VIDEOS-YouTube-FF0000?style=for-the-badge&labelColor=171A15">
+  </a>
 </p>
 
 <p align="center"><sub>Versión en español al final de la página ↓</sub></p>
@@ -158,6 +162,10 @@ Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, 
   &nbsp;
   <a href="https://github.com/htsecurity?tab=repositories">
     <img alt="Ver repositorios" src="https://img.shields.io/badge/C%C3%93DIGO-Repositorios-171A15?style=for-the-badge&labelColor=171A15">
+  </a>
+  &nbsp;
+  <a href="https://www.youtube.com/@htsecuritygithub">
+    <img alt="Ver en YouTube" src="https://img.shields.io/badge/V%C3%8DDEOS-YouTube-FF0000?style=for-the-badge&labelColor=171A15">
   </a>
 </p>
 
