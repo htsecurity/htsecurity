@@ -18,6 +18,20 @@
 
 <p align="center"><sub>Versión en español al final de la página ↓</sub></p>
 
+## New from htsecurity
+
+**[Try freevibe 0.2.0 preview](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0).** It’s an open-source coding agent for your terminal. Start with Kilo’s free models without an account or API key. In the default mode, you approve file edits and commands before they run. Try it with Node.js 22 or newer.
+
+```bash
+npx github:htsecurity/freevibe
+```
+
+[Watch a real session and read the quick start](https://github.com/htsecurity/freevibe#quick-start) · [Share feedback](https://github.com/htsecurity/freevibe/discussions)
+
+- **[ghostbill](https://github.com/htsecurity/ghostbill)** shows how many tokens your coding tools use and estimates what they would cost at public API rates. Try the local dashboard with `npx ghostbill --demo`.
+- **[AbueloOS](https://github.com/htsecurity/movil-abuelos)** gives an Android phone big buttons and one-tap family calls. The companion app lets family members adjust settings from iPhone or Android.
+- **[Downloady](https://github.com/htsecurity/downloady)** is a local download library with a queue and a browser extension.
+
 ## About me
 
 I design and build small, fast, open tools that solve specific problems. I care about software that fits in with your system, looks after your data and can be inspected before you run it.
@@ -46,16 +60,6 @@ Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, 
         <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
         &nbsp;<code>Shell · SwiftUI</code><br>
         Keeps your MacBook awake with the lid closed while your AI agents work, with battery protection, temperature limits and automatic shutdown.
-      </td>
-    </tr>
-    <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/freevibe-icon.png" alt="freevibe" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/freevibe"><strong>freevibe</strong></a>
-        &nbsp;<code>TypeScript · Coding agent · Free AI</code><br>
-        A coding agent for your terminal, like Claude Code, on free AI: Gemini, Groq, NVIDIA, Kilo, OpenRouter or the AI on your own computer. It edits files and runs commands with your approval, switches AI when a free limit runs out, and uses paid models only when you say so. Start with Kilo without a key.
       </td>
     </tr>
     <tr>
@@ -169,6 +173,20 @@ Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, 
   </a>
 </p>
 
+## Novedades de htsecurity
+
+**[Prueba freevibe 0.2.0 en versión preliminar](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0).** Es un agente de programación de código abierto para la terminal. Puedes empezar con los modelos gratuitos de Kilo sin cuenta ni clave de API. En el modo predeterminado, tú apruebas los cambios en archivos y los comandos antes de que se ejecuten. Pruébalo con Node.js 22 o superior.
+
+```bash
+npx github:htsecurity/freevibe
+```
+
+[Ver una sesión real y la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md) · [Compartir impresiones](https://github.com/htsecurity/freevibe/discussions)
+
+- **[ghostbill](https://github.com/htsecurity/ghostbill)** muestra cuántos tokens usan tus herramientas de programación y estima cuánto costarían a precios de API. Prueba el panel local con `npx ghostbill --demo`.
+- **[AbueloOS](https://github.com/htsecurity/movil-abuelos)** convierte un móvil Android en un teléfono con botones grandes y llamadas a la familia en un toque. La familia puede ajustar la configuración desde su iPhone o Android.
+- **[Downloady](https://github.com/htsecurity/downloady)** reúne tus descargas en una biblioteca local con cola y extensión de navegador.
+
 ## Sobre mí
 
 Diseño y programo herramientas pequeñas, rápidas y abiertas que resuelven problemas concretos. Me interesa el software que se integra bien con el sistema, cuida tus datos y se puede inspeccionar antes de ejecutarlo.
@@ -197,16 +215,6 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn�
         <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
         &nbsp;<code>Shell · SwiftUI</code><br>
         Tu MacBook sigue trabajando con la tapa cerrada mientras tus agentes de IA están activos, con protección térmica y de batería.
-      </td>
-    </tr>
-    <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/freevibe-icon.png" alt="freevibe" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/freevibe"><strong>freevibe</strong></a>
-        &nbsp;<code>TypeScript · Agente de código · IA gratis</code><br>
-        Un agente de programación para la terminal, como Claude Code, con IA gratis: Gemini, Groq, NVIDIA, Kilo, OpenRouter o la IA de tu ordenador. Edita archivos y ejecuta comandos con tu permiso, cambia de IA cuando se agota un límite gratis y solo usa modelos de pago cuando tú lo dices. Empieza con Kilo sin clave.
       </td>
     </tr>
     <tr>
