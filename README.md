@@ -54,8 +54,8 @@ Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, 
       </td>
       <td valign="middle">
         <a href="https://github.com/htsecurity/freevibe"><strong>freevibe</strong></a>
-        &nbsp;<code>TypeScript · CLI · Free AI</code><br>
-        Every free AI for coding in one program. Use Gemini, Groq, NVIDIA, Kilo, OpenRouter and the AI on your own computer. It switches when a free limit runs out and shows what you have left when the provider publishes that number. Start with Kilo without a key.
+        &nbsp;<code>TypeScript · Coding agent · Free AI</code><br>
+        A coding agent for your terminal, like Claude Code, on free AI: Gemini, Groq, NVIDIA, Kilo, OpenRouter or the AI on your own computer. It edits files and runs commands with your approval, switches AI when a free limit runs out, and uses paid models only when you say so. Start with Kilo without a key.
       </td>
     </tr>
     <tr>
@@ -205,8 +205,8 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn�
       </td>
       <td valign="middle">
         <a href="https://github.com/htsecurity/freevibe"><strong>freevibe</strong></a>
-        &nbsp;<code>TypeScript · CLI · IA gratis</code><br>
-        Todas las IA gratis para programar en un solo programa. Usa Gemini, Groq, NVIDIA, Kilo, OpenRouter y la IA de tu ordenador. Cambia de IA cuando se agota un límite gratis y te enseña cuánto te queda cuando el proveedor publica esa cifra. Empieza con Kilo sin clave.
+        &nbsp;<code>TypeScript · Agente de código · IA gratis</code><br>
+        Un agente de programación para la terminal, como Claude Code, con IA gratis: Gemini, Groq, NVIDIA, Kilo, OpenRouter o la IA de tu ordenador. Edita archivos y ejecuta comandos con tu permiso, cambia de IA cuando se agota un límite gratis y solo usa modelos de pago cuando tú lo dices. Empieza con Kilo sin clave.
       </td>
     </tr>
     <tr>
