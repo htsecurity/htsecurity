@@ -28,8 +28,15 @@ npx github:htsecurity/freevibe
 
 [Watch a real session and read the quick start](https://github.com/htsecurity/freevibe#quick-start) · [Share feedback](https://github.com/htsecurity/freevibe/discussions)
 
+<a href="https://github.com/htsecurity/movil-abuelos"><img src="https://raw.githubusercontent.com/htsecurity/movil-abuelos/main/docs/banner.png" alt="AbueloOS: a phone your grandparents can actually use" width="100%"></a>
+
+**[AbueloOS](https://github.com/htsecurity/movil-abuelos)** turns an Android phone into one your grandparents can actually use: huge buttons with pictures, the family's faces at the top, and nothing they can break or change by accident. The family app (iPhone or Android) shows how they're doing and changes their buttons, contacts and medicine reminders from home. Free and open source (MIT).
+
+[Watch the 1-minute video](https://github.com/htsecurity/movil-abuelos#readme) · [Build it](https://github.com/htsecurity/movil-abuelos#compilar)
+
+Also new:
+
 - **[ghostbill](https://github.com/htsecurity/ghostbill)** shows how many tokens your coding tools use and estimates what they would cost at public API rates. Try the local dashboard with `npx ghostbill --demo`.
-- **[AbueloOS](https://github.com/htsecurity/movil-abuelos)** gives an Android phone big buttons and one-tap family calls. The companion app lets family members adjust settings from iPhone or Android.
 - **[Downloady](https://github.com/htsecurity/downloady)** is a local download library with a queue and a browser extension.
 
 ## About me
@@ -183,8 +190,15 @@ npx github:htsecurity/freevibe
 
 [Ver una sesión real y la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md) · [Compartir impresiones](https://github.com/htsecurity/freevibe/discussions)
 
+<a href="https://github.com/htsecurity/movil-abuelos"><img src="https://raw.githubusercontent.com/htsecurity/movil-abuelos/main/docs/banner.png" alt="AbueloOS: un móvil que tus abuelos sí saben usar" width="100%"></a>
+
+**[AbueloOS](https://github.com/htsecurity/movil-abuelos)** convierte un Android en un móvil que tus abuelos sí saben usar: botones enormes con dibujos, las caras de la familia arriba y nada que se pueda romper o desconfigurar. Con la app de la familia (iPhone o Android) ves cómo están y les cambias botones, contactos y avisos de medicinas desde casa. Gratis y open source (MIT).
+
+[Ver el vídeo de 1 minuto](https://github.com/htsecurity/movil-abuelos#readme) · [Cómo compilarlo](https://github.com/htsecurity/movil-abuelos#compilar)
+
+Más novedades:
+
 - **[ghostbill](https://github.com/htsecurity/ghostbill)** muestra cuántos tokens usan tus herramientas de programación y estima cuánto costarían a precios de API. Prueba el panel local con `npx ghostbill --demo`.
-- **[AbueloOS](https://github.com/htsecurity/movil-abuelos)** convierte un móvil Android en un teléfono con botones grandes y llamadas a la familia en un toque. La familia puede ajustar la configuración desde su iPhone o Android.
 - **[Downloady](https://github.com/htsecurity/downloady)** reúne tus descargas en una biblioteca local con cola y extensión de navegador.
 
 ## Sobre mí
