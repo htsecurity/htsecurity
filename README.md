@@ -1,295 +1,193 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/banner-en.png" alt="htsecurity — Small apps. Big superpowers." width="100%">
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-en.png" width="100%" alt="htsecurity. Small apps. Big superpowers. A keyboard made of htsecurity app icons, with AbueloOS and freevibe as the two big yellow keys.">
 </p>
 
 <p align="center">
-  <a href="https://htsecurity.github.io/en/">
-    <img alt="Visit the portfolio" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/portfolio-htsecurity-github-io-c8ff3d.svg">
-  </a>
-  &nbsp;
-  <a href="https://github.com/htsecurity?tab=repositories">
-    <img alt="View repositories" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/code-repositories-171a15.svg">
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/@htsecuritygithub">
-    <img alt="Watch on YouTube" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/videos-youtube-ff0000.svg">
-  </a>
+  Free, open-source apps for families, developers and Mac users.<br>
+  Local first, easy to inspect, and each one built to solve one real problem.
 </p>
 
-<p align="center"><sub>Versión en español al final de la página ↓</sub></p>
+<p align="center">
+  <a href="https://htsecurity.github.io/en/"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/portfolio-en.png" alt="Visit the portfolio"></a>
+  &nbsp;
+  <a href="https://www.youtube.com/@htsecuritygithub"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/youtube-en.png" alt="Watch on YouTube"></a>
+</p>
 
-## New from htsecurity
+<p align="center"><sub><a href="#espanol">Leer en español ↓</a></sub></p>
 
-**[Try freevibe 0.2.0 preview](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0).** It’s an open-source coding agent for your terminal. Start with Kilo’s free models without an account or API key. In the default mode, you approve file edits and commands before they run. Try it with Node.js 22 or newer.
+## Flagship projects
+
+<a href="https://github.com/htsecurity/movil-abuelos"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/abueloos-en.png" width="100%" alt="AbueloOS: a phone your grandparents can actually use. Android for them, iPhone or Android for the family. Free and open source."></a>
+
+### [AbueloOS](https://github.com/htsecurity/movil-abuelos)
+
+AbueloOS turns a regular Android phone into one your grandparents can actually use: huge picture buttons, the family's faces at the top, medicine reminders, and nothing they can break or change by accident. The family app for iPhone or Android shows how they're doing and changes their contacts, buttons and reminders from home. MIT licensed.
+
+[Watch the 1-minute video](https://github.com/htsecurity/movil-abuelos#readme), [visit the website](https://htsecurity.github.io/movil-abuelos/) or [set it up yourself](https://github.com/htsecurity/movil-abuelos#compilar).
+
+<br>
+
+<a href="https://github.com/htsecurity/freevibe"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/freevibe-en.png" width="100%" alt="freevibe: like Claude Code, on free AI. No account, no key, no card. Run npx github:htsecurity/freevibe."></a>
+
+### [freevibe](https://github.com/htsecurity/freevibe)
+
+A coding agent for your terminal, like Claude Code, that starts on free AI models: Kilo with no account or key, or Gemini, Groq, NVIDIA, OpenRouter and Ollama. It reads your project, edits files and runs commands behind an approval card. When a free model hits its limit the next one answers, and freevibe asks before it ever switches to a paid model.
 
 ```bash
 npx github:htsecurity/freevibe
 ```
 
-[Watch a real session and read the quick start](https://github.com/htsecurity/freevibe#quick-start) · [Share feedback](https://github.com/htsecurity/freevibe/discussions)
+Needs Node.js 22 or newer. Version 0.2.0 is a preview: [read the quick start](https://github.com/htsecurity/freevibe#quick-start), [see the release](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) or [share feedback](https://github.com/htsecurity/freevibe/discussions).
 
-<a href="https://github.com/htsecurity/movil-abuelos"><img src="https://raw.githubusercontent.com/htsecurity/movil-abuelos/main/docs/banner.png" alt="AbueloOS: a phone your grandparents can actually use" width="100%"></a>
+## More open-source tools
 
-**[AbueloOS](https://github.com/htsecurity/movil-abuelos)** turns an Android phone into one your grandparents can actually use: huge buttons with pictures, the family's faces at the top, and nothing they can break or change by accident. The family app (iPhone or Android) shows how they're doing and changes their buttons, contacts and medicine reminders from home. Free and open source (MIT).
-
-[Watch the 1-minute video](https://github.com/htsecurity/movil-abuelos#readme) · [Build it](https://github.com/htsecurity/movil-abuelos#compilar)
-
-Also new:
-
-- **[ghostbill](https://github.com/htsecurity/ghostbill)** shows how many tokens your coding tools use and estimates what they would cost at public API rates. Try the local dashboard with `npx ghostbill --demo`.
-- **[Downloady](https://github.com/htsecurity/downloady)** is a local download library with a queue and a browser extension.
-
-## About me
-
-I design and build small, fast, open tools that solve specific problems. I care about software that fits in with your system, looks after your data and can be inspected before you run it.
-
-Right now I'm building utilities for **macOS**, diagnostic tools for **Linux**, security for **AI apps** and projects for **PS5**.
-
-## Featured projects
-
-<table width="100%" cellspacing="0" cellpadding="10" border="0">
+<table>
   <tbody>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/sbtfix-icon.png" alt="sbtfix" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/sbtfix"><strong>sbtfix</strong></a>
-        &nbsp;<code>Swift · macOS</code><br>
-        Your Sony gear, finally in sync with your Mac. Switch between noise cancelling and ambient mode, tune the sound and check battery from the menu bar. No phone and no background processes.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/ghostbill.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/ghostbill"><strong>ghostbill</strong></a> <sub>Local dashboard, runs with npx</sub><br>See every token Claude Code, Codex and OpenCode use, and what the same work would cost at API prices. Nothing leaves your computer. Try it with <code>npx ghostbill --demo</code>.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/macvibe-icon.png" alt="MacVibe" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
-        &nbsp;<code>Shell · SwiftUI</code><br>
-        Keeps your MacBook awake with the lid closed while your AI agents work, with battery protection, temperature limits and automatic shutdown.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/llm-web-guard.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/llm-web-guard"><strong>llm-web-guard</strong></a> <sub>CLI, GitHub Action and MCP server</sub><br>Security checks for apps that use LLMs: exposed keys, prompt-injection paths, AI output that reaches eval, shell or URLs, and tools with shell or SQL access.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/header-replay-icon.png" alt="header-replay" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/header-replay"><strong>header-replay</strong></a>
-        &nbsp;<code>Python · Playwright · MCP</code><br>
-        Test your headers before you break production. Simulates CSP and other headers in Chromium, compares before and after, and catches broken scripts, styles or requests before you deploy. CLI, MCP and GitHub Action.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/header-replay.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/header-replay"><strong>header-replay</strong></a> <sub>CLI, GitHub Action and MCP server</sub><br>Rehearse CSP and other security headers in a real browser and see which scripts, styles or requests would break, before you ship.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/llm-web-guard-icon.png" alt="llm-web-guard" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/llm-web-guard"><strong>llm-web-guard</strong></a>
-        &nbsp;<code>Python · MCP · AI Security</code><br>
-        Your app uses AI. Don't let it be your Achilles' heel. CLI, GitHub Action and MCP for AI apps: exposed keys, prompt injection paths, output flowing into eval/shell/URLs, and tools with shell or SQL access. Baselines, suppressions and review with Ollama or OpenRouter.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/sbtfix.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/sbtfix"><strong>sbtfix</strong></a> <sub>macOS menu bar app</sub><br>Control Sony headphones from your Mac: noise cancelling, ambient sound, Speak-to-Chat and battery, without reaching for your phone.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/ipp-doctor-icon.png" alt="ipp-doctor" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/ipp-doctor"><strong>ipp-doctor</strong></a>
-        &nbsp;<code>Python · Linux · macOS</code><br>
-        Your printer won't print. Find out why. Read-only IPP diagnostics for Linux and macOS. Checks DNS, connectivity, driverless formats, queue and supplies, then explains the next step. No root.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/macvibe.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a> <sub>macOS menu bar app and CLI</sub><br>Keep your MacBook awake with the lid closed while AI coding agents work, with battery and heat protection.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/cups-support-bundle-icon.png" alt="cups-support-bundle" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/cups-support-bundle"><strong>cups-support-bundle</strong></a>
-        &nbsp;<code>Python · CUPS · Privacy</code><br>
-        Collects CUPS diagnostics into an archive and redacts IPs, hostnames, credentials and other private data before you share it.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/downloady.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/downloady"><strong>Downloady</strong></a> <sub>Local app and browser extension</sub><br>A free downloader and library for video and music from 1,800+ sites, at the best quality available.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/htransfer-icon.png" alt="HTransferPS5" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/HTransferPS5"><strong>HTransferPS5</strong></a>
-        &nbsp;<code>Electron · JavaScript</code><br>
-        Your PS5 saves, safe and verified. Imports GarlicTransfer downloads, keeps multiple versions, verifies every file with SHA-256 and exports a copy whenever you need it.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/htransfer.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/HTransferPS5"><strong>HTransferPS5</strong></a> <sub>Desktop app</sub><br>Verified backups of your PS5 saves: import GarlicTransfer downloads, check every file with SHA-256 and export copies.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/save-lab-icon.png" alt="GTA VI Save Lab" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/GTA-VI-Save-Lab"><strong>GTA VI Save Lab</strong></a>
-        &nbsp;<code>Python · Desktop</code><br>
-        Edit money, characters, stats and completion progress in decrypted GTA VI saves. Every change is written to a new copy and verified.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/save-lab.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/GTA-VI-Save-Lab"><strong>GTA VI Save Lab</strong></a> <sub>Desktop app</sub><br>Edit money, stats and completion progress in decrypted GTA VI story saves. Every change goes to a new copy, so your original stays untouched.</td>
+    </tr>
+    <tr>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/ipp-doctor.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/ipp-doctor"><strong>ipp-doctor</strong></a> <sub>CLI for Linux and macOS</sub><br>Explains in plain language why an IPP or driverless printer isn't printing. Read-only, no root needed.</td>
+    </tr>
+    <tr>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/cups-support-bundle.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/cups-support-bundle"><strong>cups-support-bundle</strong></a> <sub>CLI for Linux and macOS</sub><br>Collects CUPS diagnostics into a support bundle and redacts IPs, hostnames and credentials before you share it.</td>
     </tr>
   </tbody>
 </table>
 
-## How I work
+## How I build
 
 - **Local by default.** Your files and your decisions stay on your machine.
-- **Native when it matters.** Lightweight, integrated interfaces with no unnecessary background processes.
-- **Open to inspect.** Public code, clear licenses and easy-to-find releases.
-- **With a purpose.** If a tool doesn't solve a real problem, there's no need to build it.
-
-## Stack
-
-<p>
-  <img alt="Swift" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/swift-080908.svg">
-  <img alt="Python" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/python-080908.svg">
-  <img alt="TypeScript" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/typescript-080908.svg">
-  <img alt="Electron" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/electron-080908.svg">
-  <img alt="Bash" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/bash-080908.svg">
-  <img alt="GitHub Actions" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/github-actions-080908.svg">
-</p>
-
----
+- **Open to inspect.** Public code, clear licenses and releases that are easy to find.
+- **Native when it matters.** Light interfaces that fit your system, with no needless background processes.
+- **One real problem each.** If a tool doesn't solve a real problem, it doesn't get built.
 
 <p align="center">
-  <sub>
-    Open source · Local first · No nonsense<br>
-    <a href="https://htsecurity.github.io/en/"><strong>Explore the portfolio →</strong></a>
-  </sub>
+  <br>
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/mark.png" width="40" height="40" alt="htsecurity">
+  <br>
+  <sub>Small apps. Big superpowers.</sub>
 </p>
+
+<a name="espanol"></a>
 
 <details>
 <summary><strong>Leer en español</strong></summary>
+<br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/banner.png" alt="htsecurity — Pequeñas apps. Grandes superpoderes." width="100%">
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-es.png" width="100%" alt="htsecurity. Pequeñas apps. Grandes superpoderes. Un teclado hecho con los iconos de las apps de htsecurity, con AbueloOS y freevibe como las dos teclas grandes amarillas.">
 </p>
 
 <p align="center">
-  <a href="https://htsecurity.github.io">
-    <img alt="Visitar el portfolio" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/portfolio-htsecurity-github-io-c8ff3d.svg">
-  </a>
-  &nbsp;
-  <a href="https://github.com/htsecurity?tab=repositories">
-    <img alt="Ver repositorios" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/c-digo-repositorios-171a15.svg">
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/@htsecuritygithub">
-    <img alt="Ver en YouTube" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/v-deos-youtube-ff0000.svg">
-  </a>
+  Apps gratis y de código abierto para familias, programadores y usuarios de Mac.<br>
+  Locales, fáciles de revisar y cada una pensada para resolver un problema real.
 </p>
 
-## Novedades de htsecurity
+<p align="center">
+  <a href="https://htsecurity.github.io/"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/portfolio-es.png" alt="Ver el portfolio"></a>
+  &nbsp;
+  <a href="https://www.youtube.com/@htsecuritygithub"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/youtube-es.png" alt="Ver en YouTube"></a>
+</p>
 
-**[Prueba freevibe 0.2.0 en versión preliminar](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0).** Es un agente de programación de código abierto para la terminal. Puedes empezar con los modelos gratuitos de Kilo sin cuenta ni clave de API. En el modo predeterminado, tú apruebas los cambios en archivos y los comandos antes de que se ejecuten. Pruébalo con Node.js 22 o superior.
+## Proyectos estrella
+
+<a href="https://github.com/htsecurity/movil-abuelos"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/abueloos-es.png" width="100%" alt="AbueloOS: un móvil que tus abuelos sí saben usar. Android para ellos, iPhone o Android para la familia. Gratis y open source."></a>
+
+### [AbueloOS](https://github.com/htsecurity/movil-abuelos)
+
+AbueloOS convierte un Android normal en un móvil que tus abuelos sí saben usar: botones enormes con dibujos, las caras de la familia arriba, avisos de medicinas y nada que se pueda romper o desconfigurar. Con la app de la familia, para iPhone o Android, ves cómo están y les cambias contactos, botones y avisos desde casa. Licencia MIT.
+
+[Mira el vídeo de 1 minuto](https://github.com/htsecurity/movil-abuelos#readme), [visita la web](https://htsecurity.github.io/movil-abuelos/) o [móntalo tú mismo](https://github.com/htsecurity/movil-abuelos#compilar).
+
+<br>
+
+<a href="https://github.com/htsecurity/freevibe"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/freevibe-es.png" width="100%" alt="freevibe: como Claude Code, con IA gratis. Sin cuenta, sin clave, sin tarjeta. Ejecuta npx github:htsecurity/freevibe."></a>
+
+### [freevibe](https://github.com/htsecurity/freevibe)
+
+Un agente de programación para la terminal, como Claude Code, que empieza con modelos de IA gratis: Kilo sin cuenta ni clave, o Gemini, Groq, NVIDIA, OpenRouter y Ollama. Lee tu proyecto, edita archivos y ejecuta comandos tras una tarjeta de aprobación. Cuando un modelo gratis llega a su límite responde el siguiente, y freevibe te pregunta antes de pasar a un modelo de pago.
 
 ```bash
 npx github:htsecurity/freevibe
 ```
 
-[Ver una sesión real y la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md) · [Compartir impresiones](https://github.com/htsecurity/freevibe/discussions)
+Necesita Node.js 22 o superior. La versión 0.2.0 es preliminar: [lee la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md), [mira la versión](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) o [cuéntanos qué te parece](https://github.com/htsecurity/freevibe/discussions).
 
-<a href="https://github.com/htsecurity/movil-abuelos"><img src="https://raw.githubusercontent.com/htsecurity/movil-abuelos/main/docs/banner.png" alt="AbueloOS: un móvil que tus abuelos sí saben usar" width="100%"></a>
+## Más herramientas open source
 
-**[AbueloOS](https://github.com/htsecurity/movil-abuelos)** convierte un Android en un móvil que tus abuelos sí saben usar: botones enormes con dibujos, las caras de la familia arriba y nada que se pueda romper o desconfigurar. Con la app de la familia (iPhone o Android) ves cómo están y les cambias botones, contactos y avisos de medicinas desde casa. Gratis y open source (MIT).
-
-[Ver el vídeo de 1 minuto](https://github.com/htsecurity/movil-abuelos#readme) · [Cómo compilarlo](https://github.com/htsecurity/movil-abuelos#compilar)
-
-Más novedades:
-
-- **[ghostbill](https://github.com/htsecurity/ghostbill)** muestra cuántos tokens usan tus herramientas de programación y estima cuánto costarían a precios de API. Prueba el panel local con `npx ghostbill --demo`.
-- **[Downloady](https://github.com/htsecurity/downloady)** reúne tus descargas en una biblioteca local con cola y extensión de navegador.
-
-## Sobre mí
-
-Diseño y programo herramientas pequeñas, rápidas y abiertas que resuelven problemas concretos. Me interesa el software que se integra bien con el sistema, cuida tus datos y se puede inspeccionar antes de ejecutarlo.
-
-Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagnóstico para **Linux**, seguridad para **apps con IA** y proyectos para **PS5**.
-
-## Proyectos destacados
-
-<table width="100%" cellspacing="0" cellpadding="10" border="0">
+<table>
   <tbody>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/sbtfix-icon.png" alt="sbtfix" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/sbtfix"><strong>sbtfix</strong></a>
-        &nbsp;<code>Swift · macOS</code><br>
-        Tus auriculares Sony en la barra de menús del Mac: modos de escucha, sonido ambiente y batería, sin sacar el móvil.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/ghostbill.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/ghostbill"><strong>ghostbill</strong></a> <sub>Panel local, se abre con npx</sub><br>Mira cada token que usan Claude Code, Codex y OpenCode y cuánto costaría ese trabajo a precios de API. Nada sale de tu ordenador. Pruébalo con <code>npx ghostbill --demo</code>.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/macvibe-icon.png" alt="MacVibe" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a>
-        &nbsp;<code>Shell · SwiftUI</code><br>
-        Tu MacBook sigue trabajando con la tapa cerrada mientras tus agentes de IA están activos, con protección térmica y de batería.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/llm-web-guard.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/llm-web-guard"><strong>llm-web-guard</strong></a> <sub>CLI, GitHub Action y servidor MCP</sub><br>Revisa la seguridad de apps que usan LLMs: claves expuestas, rutas de prompt injection, salidas de la IA que llegan a eval, shell o URLs, y herramientas con acceso a shell o SQL.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/header-replay-icon.png" alt="header-replay" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/header-replay"><strong>header-replay</strong></a>
-        &nbsp;<code>Python · Playwright · MCP</code><br>
-        Ensaya cabeceras de seguridad en un navegador real y detecta qué se rompe antes de desplegar. CLI, GitHub Action y MCP.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/header-replay.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/header-replay"><strong>header-replay</strong></a> <sub>CLI, GitHub Action y servidor MCP</sub><br>Ensaya la CSP y otras cabeceras de seguridad en un navegador real y mira qué scripts, estilos o peticiones se romperían antes de desplegar.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/llm-web-guard-icon.png" alt="llm-web-guard" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/llm-web-guard"><strong>llm-web-guard</strong></a>
-        &nbsp;<code>Python · MCP · AI Security</code><br>
-        CLI, GitHub Action y MCP para detectar claves expuestas, prompts manipulables, salidas hacia eval/shell/URLs y herramientas con shell o SQL. Baseline, supresiones y revisión con Ollama o OpenRouter.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/sbtfix.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/sbtfix"><strong>sbtfix</strong></a> <sub>App para la barra de menús de macOS</sub><br>Controla tus auriculares Sony desde el Mac: cancelación de ruido, sonido ambiente, Speak-to-Chat y batería, sin sacar el móvil.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/ipp-doctor-icon.png" alt="ipp-doctor" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/ipp-doctor"><strong>ipp-doctor</strong></a>
-        &nbsp;<code>Python · Linux · IPP</code><br>
-        Diagnóstico de solo lectura que explica por qué una impresora IPP/driverless no imprime, sin root ni cambios en CUPS.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/macvibe.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/macvibe"><strong>MacVibe</strong></a> <sub>App para la barra de menús de macOS y CLI</sub><br>Tu MacBook sigue despierto con la tapa cerrada mientras trabajan tus agentes de IA, con protección de batería y temperatura.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/cups-support-bundle-icon.png" alt="cups-support-bundle" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/cups-support-bundle"><strong>cups-support-bundle</strong></a>
-        &nbsp;<code>Python · CUPS · Privacidad</code><br>
-        Genera un informe de soporte de CUPS y sustituye IPs, hostnames, credenciales y otros datos antes de compartirlo.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/downloady.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/downloady"><strong>Downloady</strong></a> <sub>App local y extensión de navegador</sub><br>Descargador y biblioteca gratis para vídeo y música de más de 1.800 webs, con la mejor calidad disponible.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/htransfer-icon.png" alt="HTransferPS5" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/HTransferPS5"><strong>HTransferPS5</strong></a>
-        &nbsp;<code>Electron · JavaScript</code><br>
-        Biblioteca local para conservar, verificar con SHA-256 y exportar copias de tus partidas de PS5.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/htransfer.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/HTransferPS5"><strong>HTransferPS5</strong></a> <sub>App de escritorio</sub><br>Copias verificadas de tus partidas de PS5: importa descargas de GarlicTransfer, comprueba cada archivo con SHA-256 y exporta copias.</td>
     </tr>
     <tr>
-      <td width="72" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/save-lab-icon.png" alt="GTA VI Save Lab" width="56">
-      </td>
-      <td valign="middle">
-        <a href="https://github.com/htsecurity/GTA-VI-Save-Lab"><strong>GTA VI Save Lab</strong></a>
-        &nbsp;<code>Python · Desktop</code><br>
-        Editor de partidas descifradas de GTA VI que siempre escribe una copia nueva y deja intacto el original.
-      </td>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/save-lab.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/GTA-VI-Save-Lab"><strong>GTA VI Save Lab</strong></a> <sub>App de escritorio</sub><br>Edita dinero, estadísticas y progreso en partidas descifradas del modo historia de GTA VI. Cada cambio va a una copia nueva y el original queda intacto.</td>
+    </tr>
+    <tr>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/ipp-doctor.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/ipp-doctor"><strong>ipp-doctor</strong></a> <sub>CLI para Linux y macOS</sub><br>Explica en lenguaje claro por qué una impresora IPP o driverless no imprime. Solo lectura y sin root.</td>
+    </tr>
+    <tr>
+      <td width="64" align="center" valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/icons/cups-support-bundle.png" width="44" height="44" alt=""></td>
+      <td valign="top"><a href="https://github.com/htsecurity/cups-support-bundle"><strong>cups-support-bundle</strong></a> <sub>CLI para Linux y macOS</sub><br>Reúne los diagnósticos de CUPS en un paquete de soporte y oculta IPs, nombres de equipo y credenciales antes de compartirlo.</td>
     </tr>
   </tbody>
 </table>
@@ -297,28 +195,15 @@ Ahora mismo estoy construyendo utilidades para **macOS**, herramientas de diagn�
 ## Cómo trabajo
 
 - **Local por defecto.** Tus archivos y tus decisiones se quedan en tu equipo.
-- **Nativo cuando importa.** Interfaces ligeras, integradas y sin procesos innecesarios.
-- **Abierto para inspeccionar.** Código público, licencias claras y releases accesibles.
-- **Con propósito.** Si una herramienta no resuelve un problema real, no hace falta construirla.
-
-## Stack
-
-<p>
-  <img alt="Swift" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/swift-080908.svg">
-  <img alt="Python" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/python-080908.svg">
-  <img alt="TypeScript" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/typescript-080908.svg">
-  <img alt="Electron" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/electron-080908.svg">
-  <img alt="Bash" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/bash-080908.svg">
-  <img alt="GitHub Actions" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/badges/github-actions-080908.svg">
-</p>
-
----
+- **Abierto para revisar.** Código público, licencias claras y versiones fáciles de encontrar.
+- **Nativo cuando importa.** Interfaces ligeras que encajan en tu sistema, sin procesos innecesarios.
+- **Un problema real cada una.** Si una herramienta no resuelve un problema real, no se construye.
 
 <p align="center">
-  <sub>
-    Código abierto · Local first · Sin humo<br>
-    <a href="https://htsecurity.github.io"><strong>Explora el portfolio →</strong></a>
-  </sub>
+  <br>
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/mark.png" width="40" height="40" alt="htsecurity">
+  <br>
+  <sub>Pequeñas apps. Grandes superpoderes.</sub>
 </p>
 
 </details>
