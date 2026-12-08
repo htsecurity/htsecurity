@@ -10,3 +10,8 @@
 - The CLI tools (header-replay, llm-web-guard, ipp-doctor, cups-support-bundle) got new house icons in the palette; apps with their own icon keep it.
 - Old lime assets moved to `assets/legacy/`; no other repo links to them.
 - No star counts or third-party stat widgets: they go stale or time out through GitHub's image proxy.
+
+## 2026-12-08: X account
+
+- The profile links the new X account @htsecuritydev with a third button after YouTube, in both languages ("Follow on X" / "Seguir en X"). It uses the secondary ink style, like YouTube, so the portfolio stays the one yellow call to action.
+- The X glyph is the official logo shape in white, added to `design/button.html` as `i=x`.

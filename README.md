@@ -11,6 +11,8 @@
   <a href="https://htsecurity.github.io/en/"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/portfolio-en.png" alt="Visit the portfolio"></a>
   &nbsp;
   <a href="https://www.youtube.com/@htsecuritygithub"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/youtube-en.png" alt="Watch on YouTube"></a>
+  &nbsp;
+  <a href="https://x.com/htsecuritydev"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/x-en.png" alt="Follow @htsecuritydev on X"></a>
 </p>
 
 <p align="center"><sub><a href="#espanol">Leer en español ↓</a></sub></p>
@@ -119,6 +121,8 @@ Needs Node.js 22 or newer. Version 0.2.0 is a preview: [read the quick start](ht
   <a href="https://htsecurity.github.io/"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/portfolio-es.png" alt="Ver el portfolio"></a>
   &nbsp;
   <a href="https://www.youtube.com/@htsecuritygithub"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/youtube-es.png" alt="Ver en YouTube"></a>
+  &nbsp;
+  <a href="https://x.com/htsecuritydev"><img height="48" src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/buttons/x-es.png" alt="Seguir a @htsecuritydev en X"></a>
 </p>
 
 ## Proyectos estrella
