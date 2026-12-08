@@ -37,7 +37,7 @@ A coding agent for your terminal, like Claude Code, that starts on free AI model
 npx github:htsecurity/freevibe
 ```
 
-Needs Node.js 22 or newer. Version 0.2.0 is a preview: [read the quick start](https://github.com/htsecurity/freevibe#quick-start), [see the release](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) or [share feedback](https://github.com/htsecurity/freevibe/discussions).
+Needs Node.js 22 or newer. Version 0.2.0 is a preview: [read the quick start](https://github.com/htsecurity/freevibe#quick-start), [watch the tutorial (3:58)](https://youtu.be/KeApv_OvuEQ), [see the release](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) or [share feedback](https://github.com/htsecurity/freevibe/discussions).
 
 ## More open-source tools
 
@@ -143,7 +143,7 @@ Un agente de programación para la terminal, como Claude Code, que empieza con m
 npx github:htsecurity/freevibe
 ```
 
-Necesita Node.js 22 o superior. La versión 0.2.0 es preliminar: [lee la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md), [mira la versión](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) o [cuéntanos qué te parece](https://github.com/htsecurity/freevibe/discussions).
+Necesita Node.js 22 o superior. La versión 0.2.0 es preliminar: [lee la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md), [mira el tutorial (3:58)](https://youtu.be/wOt-kT0huo8), [mira la versión](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) o [cuéntanos qué te parece](https://github.com/htsecurity/freevibe/discussions).
 
 ## Más herramientas open source
 
