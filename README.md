@@ -29,7 +29,7 @@ AbueloOS turns a regular Android phone into one your grandparents can actually u
 
 <br>
 
-<a href="https://github.com/htsecurity/freevibe"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/freevibe-en.png" width="100%" alt="freevibe: like Claude Code, on free AI. No account, no key, no card. Run npx github:htsecurity/freevibe."></a>
+<a href="https://github.com/htsecurity/freevibe"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/freevibe-en.png" width="100%" alt="freevibe: like Claude Code, on free AI. No account, no key, no card. Run npx freevibe."></a>
 
 ### [freevibe](https://github.com/htsecurity/freevibe)
 
@@ -137,7 +137,7 @@ AbueloOS convierte un Android normal en un móvil que tus abuelos sí saben usar
 
 <br>
 
-<a href="https://github.com/htsecurity/freevibe"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/freevibe-es.png" width="100%" alt="freevibe: como Claude Code, con IA gratis. Sin cuenta, sin clave, sin tarjeta. Ejecuta npx github:htsecurity/freevibe."></a>
+<a href="https://github.com/htsecurity/freevibe"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/flagship/freevibe-es.png" width="100%" alt="freevibe: como Claude Code, con IA gratis. Sin cuenta, sin clave, sin tarjeta. Ejecuta npx freevibe."></a>
 
 ### [freevibe](https://github.com/htsecurity/freevibe)
 
