@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-en.png" width="100%" alt="htsecurity. Small apps. Big superpowers. A keyboard made of htsecurity app icons, with AbueloOS and freevibe as the two big yellow keys.">
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-en.png" width="100%" alt="htsecurity. Small apps. Big superpowers. A keyboard made of the htsecurity app icons, with AbueloOS and freevibe as the two wide keys.">
 </p>
 
 <p align="center">
@@ -109,7 +109,7 @@ Needs Node.js 22 or newer. To keep it as a command, run `npm install -g freevibe
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-es.png" width="100%" alt="htsecurity. Pequeñas apps. Grandes superpoderes. Un teclado hecho con los iconos de las apps de htsecurity, con AbueloOS y freevibe como las dos teclas grandes amarillas.">
+  <img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-es.png" width="100%" alt="htsecurity. Apps pequeñas. Grandes superpoderes. Un teclado hecho con los iconos de las apps de htsecurity, con AbueloOS y freevibe como las dos teclas anchas.">
 </p>
 
 <p align="center">
