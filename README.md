@@ -25,7 +25,7 @@
 
 AbueloOS turns a regular Android phone into one your grandparents can actually use: huge picture buttons, the family's faces at the top, medicine reminders, and nothing they can break or change by accident. The family app for iPhone or Android shows how they're doing and changes their contacts, buttons and reminders from home. MIT licensed.
 
-[Watch the 1-minute video](https://github.com/htsecurity/movil-abuelos#readme), [visit the website](https://htsecurity.github.io/movil-abuelos/) or [set it up yourself](https://github.com/htsecurity/movil-abuelos#compilar).
+[Watch the ad (1:11)](https://github.com/htsecurity/movil-abuelos#readme), [watch the install tutorial (Spanish, 5:39)](https://youtu.be/6awlkdtrnnU), [see what's new in v0.2.0](https://github.com/htsecurity/movil-abuelos/releases/tag/v0.2.0), [visit the website](https://htsecurity.github.io/movil-abuelos/) or [install it for free by asking an AI](https://github.com/htsecurity/movil-abuelos#instalar-abueloos-gratis-pidiéndoselo-a-una-ia).
 
 <br>
 
@@ -36,10 +36,10 @@ AbueloOS turns a regular Android phone into one your grandparents can actually u
 A coding agent for your terminal, like Claude Code, that starts on free AI models: Kilo with no account or key, or Gemini, Groq, NVIDIA, OpenRouter and Ollama. It reads your project, edits files and runs commands behind an approval card. When a free model hits its limit the next one answers, and freevibe asks before it ever switches to a paid model.
 
 ```bash
-npx github:htsecurity/freevibe
+npx freevibe
 ```
 
-Needs Node.js 22 or newer. Version 0.2.0 is a preview: [read the quick start](https://github.com/htsecurity/freevibe#quick-start), [watch the tutorial (3:58)](https://youtu.be/KeApv_OvuEQ), [see the release](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) or [share feedback](https://github.com/htsecurity/freevibe/discussions).
+Needs Node.js 22 or newer. To keep it as a command, run `npm install -g freevibe`, then type `freevibe`. Version 0.3.3 is a preview: [read the quick start](https://github.com/htsecurity/freevibe#quick-start), [watch the tutorial (3:58)](https://youtu.be/KeApv_OvuEQ), [see what's new in v0.3 (0:56)](https://youtu.be/1zPMbdu6cRk), [see the release](https://github.com/htsecurity/freevibe/releases/tag/v0.3.3) or [share feedback](https://github.com/htsecurity/freevibe/discussions).
 
 ## More open-source tools
 
@@ -133,7 +133,7 @@ Needs Node.js 22 or newer. Version 0.2.0 is a preview: [read the quick start](ht
 
 AbueloOS convierte un Android normal en un móvil que tus abuelos sí saben usar: botones enormes con dibujos, las caras de la familia arriba, avisos de medicinas y nada que se pueda romper o desconfigurar. Con la app de la familia, para iPhone o Android, ves cómo están y les cambias contactos, botones y avisos desde casa. Licencia MIT.
 
-[Mira el vídeo de 1 minuto](https://github.com/htsecurity/movil-abuelos#readme), [visita la web](https://htsecurity.github.io/movil-abuelos/) o [móntalo tú mismo](https://github.com/htsecurity/movil-abuelos#compilar).
+[Mira el anuncio (1:11)](https://github.com/htsecurity/movil-abuelos#readme), [el tutorial para instalarlo (5:39)](https://youtu.be/6awlkdtrnnU), [las novedades de la v0.2.0](https://github.com/htsecurity/movil-abuelos/releases/tag/v0.2.0), [visita la web](https://htsecurity.github.io/movil-abuelos/) o [instálalo gratis pidiéndoselo a una IA](https://github.com/htsecurity/movil-abuelos#instalar-abueloos-gratis-pidiéndoselo-a-una-ia).
 
 <br>
 
@@ -144,10 +144,10 @@ AbueloOS convierte un Android normal en un móvil que tus abuelos sí saben usar
 Un agente de programación para la terminal, como Claude Code, que empieza con modelos de IA gratis: Kilo sin cuenta ni clave, o Gemini, Groq, NVIDIA, OpenRouter y Ollama. Lee tu proyecto, edita archivos y ejecuta comandos tras una tarjeta de aprobación. Cuando un modelo gratis llega a su límite responde el siguiente, y freevibe te pregunta antes de pasar a un modelo de pago.
 
 ```bash
-npx github:htsecurity/freevibe
+npx freevibe
 ```
 
-Necesita Node.js 22 o superior. La versión 0.2.0 es preliminar: [lee la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md), [mira el tutorial (3:58)](https://youtu.be/wOt-kT0huo8), [mira la versión](https://github.com/htsecurity/freevibe/releases/tag/v0.2.0) o [cuéntanos qué te parece](https://github.com/htsecurity/freevibe/discussions).
+Necesita Node.js 22 o superior. Para dejarlo instalado como comando, ejecuta `npm install -g freevibe` y luego escribe `freevibe`. La versión 0.3.3 es preliminar: [lee la guía de inicio](https://github.com/htsecurity/freevibe/blob/main/README.es.md), [mira el tutorial (3:58)](https://youtu.be/wOt-kT0huo8), [mira las novedades de la v0.3 (0:56)](https://youtu.be/jHlmtw5v3hw), [mira la versión](https://github.com/htsecurity/freevibe/releases/tag/v0.3.3) o [cuéntanos qué te parece](https://github.com/htsecurity/freevibe/discussions).
 
 ## Más herramientas open source
 
