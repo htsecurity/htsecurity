@@ -9,7 +9,7 @@
 </tr>
 <tr>
 <td valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/profile/abueloos.png" width="52" alt=""></td>
-<td><b><a href="https://github.com/htsecurity/movil-abuelos">AbueloOS</a></b> &nbsp; <sub>Android</sub><br>Tap a face to call family. A relative can update contacts and reminders remotely, without walking someone through Android settings.<br><a href="https://htsecurity.github.io/movil-abuelos/">See how it works</a> · <a href="https://htsecurity.github.io/abueloos-instalador/">Install via USB</a></td>
+<td><b><a href="https://github.com/htsecurity/movil-abuelos">AbueloOS</a></b> &nbsp; <sub>Android</sub><br>Tap a face to call family. A relative can update contacts and reminders remotely, without walking someone through Android settings.<br><b>181 stars and 31 forks in its first week</b> · covered by <a href="https://www.muycomputer.com/2026/12/08/abueloos-cuando-la-tecnologia-se-adapta-a-nuestros-mayores/">MuyComputer</a>, <a href="https://elchapuzasinformatico.com/2026/12/claude-elimina-basura-preinstalada-xiaomi-abueloos/">El Chapuzas Informático</a>, <a href="https://revistatic.net/movil/abueloos-adapta-movil-android-personas-mayores">RevistaTIC</a> and <a href="https://www.elperiodico.digital/accesibilidad/como-abueloos-hace-el-movil-mas-facil-para-nuestros-mayores-545440.html">El Periódico Digital</a><br><a href="https://htsecurity.github.io/movil-abuelos/">See how it works</a> · <a href="https://htsecurity.github.io/abueloos-instalador/">Install via USB</a></td>
 </tr>
 <tr>
 <td valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/profile/freevibe.png" width="52" alt=""></td>
