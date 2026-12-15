@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="heading note">
+<title id="heading">htsecurity · Open source for everyday problems.</title>
+<desc id="note">A contact on a phone connects to a FreeVibe code editor.</desc>
+<defs>
+ <linearGradient id="navy" x1="0" x2="1" y1="0" y2="0.3"><stop stop-color="#081328"/><stop offset="1" stop-color="#132449"/></linearGradient>
+ <linearGradient id="sun" x1="0" x2=".95" y1="0" y2="1"><stop stop-color="#ffe9a1"/><stop offset="1" stop-color="#ffc21a"/></linearGradient>
+ <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#223969"/><stop offset="1" stop-color="#132341"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#8099cf" opacity=".37"/></pattern>
+ <linearGradient id="mask"><stop stop-color="white" stop-opacity="0"/><stop offset=".37" stop-color="white"/></linearGradient>
+ <mask id="fade"><rect x="600" width="680" height="300" fill="url(#mask)"/></mask>
+ <clipPath id="frame"><rect width="1280" height="300" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1280" height="300" fill="url(#navy)"/>
+ <rect width="1280" height="300" fill="url(#grid)" mask="url(#fade)"/>
+ <g transform="translate(67 74) scale(.178)"><path fill="#AF8305" d="M16 232C16 37.6 40 16 256 16C472 16 496 37.6 496 232V280C496 474.4 472 496 256 496C40 496 16 474.4 16 280Z"/>
+<path fill="#FFC21A" d="M16 232C16 37.6 40 16 256 16C472 16 496 37.6 496 232C496 426.4 472 448 256 448C40 448 16 426.4 16 232Z"/>
+<path fill="#0E1B3D" fill-rule="evenodd" d="M100 111.1H156.5V205C165.4 190.2 185 177.9 210.6 177.9C246.5 177.9 266.6 200.1 266.6 246.7V352.9H210.1V254.1C210.1 234.5 203.7 220.7 185.5 220.7C167.8 220.7 156.5 234.5 156.5 263.9V352.9H100ZM318.6 141.1H375.1V183.3H412V226.1H375.1V293.4C375.1 303.3 380.1 307.2 391.9 307.2H412V352.9H368.8C334.4 352.9 318.6 336.2 318.6 310.6V226.1H290.6V183.3H318.6Z"/></g>
+ <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+  <text x="179" y="146" font-size="86" font-weight="720" fill="#fafcff" letter-spacing="-4">htsecurity</text>
+  <text x="70" y="219" font-size="33" fill="#c6d4ed" letter-spacing="-.5">Open source for everyday problems.</text>
+ </g>
+ <g fill="none" stroke="#6980ab" stroke-width="1.6" opacity=".54">
+  <path d="M624 205H727Q747 205 757 185L811 77C819 61 829 55 848 55H1250"/>
+  <path d="M688 248H815Q829 248 837 235L881 164Q889 150 906 150H1305"/>
+  <circle cx="1087" cy="157" r="186"/><circle cx="1087" cy="157" r="205"/>
+ </g>
+ <g transform="translate(790 35) rotate(-8 63 114)">
+  <rect x="0" y="7" width="130" height="225" rx="29" fill="#061328" stroke="#3b5281" stroke-width="2"/>
+  <rect width="130" height="225" rx="29" fill="url(#shade)" stroke="#a3b8da" stroke-width="2.8"/>
+  <path d="M54 15h22" stroke="#9eb1d1" stroke-width="5" stroke-linecap="round"/>
+  <rect x="12" y="30" width="106" height="122" rx="19" fill="url(#sun)"/>
+  <circle cx="65" cy="74" r="23" fill="#102045"/>
+  <path d="M27 137C29 92 101 92 103 137Z" fill="#102045"/>
+  <rect x="12" y="163" width="106" height="44" rx="15" fill="#7ee0c3"/>
+  <path d="M50 174q0-3 3-3h5l4 9-4 3q2 6 10 8l3-4 8 4v5q0 3-3 3C62 199 50 185 50 174Z" fill="#0b2540"/>
+ </g>
+ <g transform="translate(988 70) rotate(6 109 80)">
+  <rect x="0" y="10" width="221" height="160" fill="#061328" stroke="#43577b" stroke-width="2" rx="19"/>
+  <rect width="221" height="160" fill="url(#shade)" stroke="#a7bee1" stroke-width="2.6" rx="19"/>
+  <path d="M1 36H220" stroke="#7591b7" stroke-width="1.8"/>
+  <g fill="#c5d3eb"><circle cx="21" cy="18" r="4"/><circle cx="36" cy="18" r="4"/><circle cx="51" cy="18" r="4"/></g>
+  <g transform="translate(21 72) scale(.28)" fill="#fff"><path d="M0 195v-59c0-12.8 2.7-25 7.7-37.1L30 45.7C42 17.4 65.5 0 95.1 0h132.1l-22.9 34.8C197.1 45.6 186.7 51 173 51H94.4c-6.8 0-11.9 3.2-15 9L71 75h78l-16.7 25.3C125.9 110 116.8 115 104.7 115H48.4Z"/>
+<path d="M52 132.4h30.8c10.8 0 19.5 4.7 25.5 13.8l13.4 19.9 51.6-77.4C181.2 77 191.8 71 206 71h40l-78.8 120.5C159 204 148 210 133.6 210h-15.7c-13.6 0-24.8-6.4-31.4-18Z"/></g>
+  <g stroke-linecap="round" stroke-width="7">
+   <path d="M116 68h36m13 0h29" stroke="#99b7ee"/>
+   <path d="M129 89h59" stroke="#ffce47"/>
+   <path d="M129 110h22m13 0h15" stroke="#7ee0c3"/>
+   <path d="M116 131h33" stroke="#99b7ee"/>
+  </g>
+ </g>
+ <path d="M904 148H955Q968 148 968 161V172Q968 184 980 184H1006" fill="none" stroke="#ffc421" stroke-width="3"/>
+ <g fill="#ffc21a" stroke="#122344" stroke-width="4"><circle cx="904" cy="148" r="8"/><circle cx="1006" cy="184" r="8"/></g>
+</g></svg>

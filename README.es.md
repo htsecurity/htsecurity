@@ -1,16 +1,29 @@
-<p align="center"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/hero-es.png" width="100%" alt="htsecurity · AbueloOS &amp; freevibe"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/brand/masthead-es.svg" width="100%" alt="htsecurity · Código abierto para el día a día."></p>
 
 <p align="center"><a href="https://github.com/htsecurity/htsecurity/blob/main/README.md">English</a> &nbsp; · &nbsp; <a href="https://htsecurity.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.youtube.com/@htsecuritygithub">YouTube</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hectorburguillos/">LinkedIn</a></p>
 
-## [AbueloOS](https://github.com/htsecurity/movil-abuelos)
+Creo y mantengo aplicaciones de código abierto. Mi hermano y yo empezamos adaptando un móvil para que nuestra abuela pudiera usarlo por su cuenta. Ahora también trabajo para que más gente pueda crear sus propias aplicaciones.
 
-Mi hermano y yo hicimos AbueloOS para nuestra abuela. Para llamarnos, le basta con tocar una de nuestras fotos en la pantalla de inicio de su Android. Desde nuestro móvil podemos añadir contactos y preparar recordatorios.
+## [FreeVibe](https://github.com/htsecurity/freevibe/blob/main/README.es.md)  ·  Programar con IA desde el escritorio
 
-Publico las versiones y atiendo las consultas de instalación. Un Realme bloqueó la configuración porque detectaba un segundo perfil que su dueño no podía ver. [Actualizamos el instalador web](https://github.com/htsecurity/abueloos-instalador/commit/a46ee69865dc28f34e1f3a623116e9e3ad5ac630) para buscar perfiles ocultos y [expliqué al usuario](https://github.com/htsecurity/movil-abuelos/issues/10#issuecomment-7632739527) cómo continuar y qué datos podía perder.
+Empieza con una carpeta y una frase. Pide a dos agentes que creen una web de reservas en copias separadas. Sigue sus avances en el chat y compara los resultados antes de elegir qué guardar. También puedes probar una plantilla sin conexión y sin cuenta.
 
-[Ver la aplicación](https://htsecurity.github.io/movil-abuelos/) · [Probar el instalador sin móvil](https://htsecurity.github.io/abueloos-instalador/?demo=update) · [Instalar por USB](https://htsecurity.github.io/abueloos-instalador/) · [Versiones](https://github.com/htsecurity/movil-abuelos/releases) · [Código del instalador](https://github.com/htsecurity/abueloos-instalador)
+**[Descargar para Mac o Windows](https://htsecurity.github.io/freevibe/#descarga)** · [Ver el chat en 17 segundos](https://htsecurity.github.io/freevibe/#chat) · [Primer proyecto](https://htsecurity.github.io/freevibe/guia.html) · [Novedades](https://github.com/htsecurity/freevibe/releases/latest)
 
-**Primera semana** · 181 estrellas, 31 forks y cinco versiones. En la [3.4](https://github.com/htsecurity/movil-abuelos/releases/tag/v3.4.0) añadimos pictogramas opcionales y videollamadas entre dos Android vinculados.
+## [AbueloOS](https://github.com/htsecurity/movil-abuelos)  ·  Un Android para nuestra abuela
+
+Para llamarnos, le basta con tocar una foto. Desde nuestros teléfonos podemos actualizar sus contactos y poner recordatorios. En *A tu manera*, Violeta adapta el mismo proyecto para sus padres, que tienen gustos muy distintos.
+
+**[Ver el vídeo · 52 s](https://htsecurity.github.io/movil-abuelos/a-tu-manera/)** · [Probar el instalador sin móvil](https://htsecurity.github.io/abueloos-instalador/?demo=update) · [Instalar por USB](https://htsecurity.github.io/abueloos-instalador/) · [Código](https://github.com/htsecurity/movil-abuelos)
+
+<details>
+<summary>Cómo mantenemos AbueloOS y ayudamos a las familias</summary>
+
+Un segundo perfil de Android que el dueño del teléfono no veía impedía instalar la aplicación. [Actualizamos el instalador](https://github.com/htsecurity/abueloos-instalador/commit/a46ee69865dc28f34e1f3a623116e9e3ad5ac630) y [explicamos las opciones](https://github.com/htsecurity/movil-abuelos/issues/10#issuecomment-7632739527) para que pudiera decidir qué datos conservar.
+
+[Pedir ayuda para instalar](https://github.com/htsecurity/movil-abuelos/issues/new/choose) · [Avisar en privado de un problema de seguridad](https://github.com/htsecurity/movil-abuelos/blob/main/SECURITY.md)
+
+</details>
 
 <details>
 <summary>AbueloOS en la prensa</summary>
@@ -19,28 +32,12 @@ Publico las versiones y atiendo las consultas de instalación. Un Realme bloque�
 
 </details>
 
-¿Lo has probado? Cuéntanos [qué móvil y qué versión de Android usas](https://github.com/htsecurity/movil-abuelos/issues/new/choose). Omite los datos de tu familia. Para avisos de seguridad, usa el [canal privado](https://github.com/htsecurity/movil-abuelos/blob/main/SECURITY.md).
+## Otros proyectos
 
-## Otras aplicaciones
-
-<table>
-<tr>
-<td valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/profile/freevibe.png" width="52" alt=""></td>
-<td><b><a href="https://github.com/htsecurity/freevibe">freevibe</a></b> &nbsp; <sub>TypeScript · Node.js 22+</sub><br>Compara cómo resuelven varios modelos la misma tarea de programación. Revisa los cambios, las pruebas y el coste de cada propuesta.<br><code>npx freevibe web</code> · <a href="https://github.com/htsecurity/freevibe/releases">Versiones</a> · <a href="https://github.com/htsecurity/freevibe/actions/workflows/ci.yml">Pruebas en Linux, macOS y Windows</a></td>
-</tr>
-<tr>
-<td valign="top"><img src="https://raw.githubusercontent.com/htsecurity/htsecurity/main/assets/profile/dualbridge.png" width="52" alt=""></td>
-<td><b><a href="https://github.com/htsecurity/DualBridge">DualBridge</a></b> &nbsp; <sub>macOS 13+ · Swift</sub><br>Se me rompió el mando de la PS5. Tenía uno de PS4 en un cajón, así que hice una app para Mac y volví a jugar en la tele.<br>Creé la app al completo con <a href="https://github.com/htsecurity/freevibe">freevibe</a> y <b>Gemini 4 Neon</b> por menos de 5 USD en costes de API.<br><a href="https://github.com/htsecurity/DualBridge/releases/latest">Descargar DualBridge</a> · <a href="https://github.com/htsecurity/DualBridge#readme">Cómo funciona</a></td>
-</tr>
-</table>
-
-<h3>Seguridad y costes de IA</h3>
-
-<ul>
-<li><a href="https://github.com/htsecurity/llm-web-guard">llm-web-guard</a> — Detecta claves expuestas y usos inseguros de respuestas de IA en cada pull request.</li>
-<li><a href="https://github.com/htsecurity/header-replay">header-replay</a> — Comprueba en un navegador qué bloquearía una nueva política CSP.</li>
-<li><a href="https://github.com/htsecurity/ghostbill">ghostbill</a> — Calcula cuánto pagarías por API por tus sesiones de Claude Code, Codex y OpenCode.</li>
-</ul>
+- [DualBridge](https://github.com/htsecurity/DualBridge) · Una app de Mac que hice con FreeVibe para aprovechar el mando de PS4 cuando se rompió el de PS5.
+- [ghostbill](https://github.com/htsecurity/ghostbill) · Estima el coste por API de sesiones de Claude Code, Codex y OpenCode.
+- [llm-web-guard](https://github.com/htsecurity/llm-web-guard) · Revisa cambios en busca de claves expuestas y usos inseguros de respuestas de IA.
+- [header-replay](https://github.com/htsecurity/header-replay) · Muestra qué bloquearía una nueva política de seguridad de contenido en el navegador.
 
 <details>
 <summary><b>Más proyectos</b> · macOS, PS5, multimedia e impresión</summary>
